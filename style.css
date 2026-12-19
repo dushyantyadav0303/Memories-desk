@@ -12,8 +12,8 @@ body {
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    background-color: #64573d;
-    color: #d00af8;
+    background-color: #211936;
+    color: #E5A4FF;
    font-family: "Caveat", cursive;
     text-align: center;
 }
@@ -34,9 +34,9 @@ aside {
     left: 0;
     width: 150px;
     height: 100vh;
-    background: #362307;
-    color: #eedbb8;
-    border-right: 4px solid #eedbb8;
+    background: #302044;
+    color: #F5D9FF;
+    border-right: 4px solid #F5D9FF;
     padding: 24px 14px;
     text-align: left;
 }
@@ -49,14 +49,14 @@ aside a {
     display: block;
     margin-top: 6px;
     padding: 6px 8px;
-    color: #eedbb8;
+    color: #F5D9FF;
     font-weight: bold;
     text-decoration: none;
 }
  
 aside a:hover {
-    background: #eedbb8;
-    color: #362307;
+    background: #F5D9FF;
+    color: #302044;
 }
  
 main {
@@ -72,9 +72,9 @@ section {
     width: 100%;
     height: 100%;
     padding-top: 24px;
-    background-color: #644413;
+    background-color: #65418A;
     background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
-    border: 7px solid #362307;
+    border: 7px solid #302044;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
 }
  
@@ -83,10 +83,17 @@ section {
     height: 205px;
     margin: 0 auto;
     padding: 34px 16px 20px 22px;
-    background-color: #fff0c2;
-    border-left: 6px solid #976123;
-    transform: rotate(-3deg);
+    background-color: #FFF0D6;
+    border-left: 6px solid #B77BDA;
+    transform: rotate(-8deg);
     box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
+    transition: 0.3s ease;
+}
+
+.notebk:hover {
+    transform: rotate(0deg) translateY(-10px);
+        box-shadow: inset  0 0 18px #d59cff,0 0 40px rgba(190, 110, 255, 0.6),0 12px 25px rgba(0, 0, 0, 0.4);
+    
 }
  
 .notebk h2 {
@@ -99,3 +106,6 @@ section {
     font-size: 0.95rem;
     line-height: 24px;
 }
+
+
+
